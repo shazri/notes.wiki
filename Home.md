@@ -1,0 +1,7 @@
+Tensorflow is an open source machine learning and deep learning platform.It was out there in 2015 and have made a good name due to its fast and good features. It can be used for multiple tasks like image classification, natural language processing, digit recognition to more complex problem. Tensorflow is becoming a great platform for both machine learning and deep learning. Previously when it was launched at that time it only supports Linux and Mac. After huge requests from developer Google has finally released the latest version r12.0 with Windows support both CPU and GPU version of Windows. As machine learning and deep learning both are resource intensive tasks, GPU support for Windows increase the performance of training large data and solving more complex problems. It also support multiple languages APIs (C++, Python & Go) also with mobile support (Android & iOS).
+
+Let’s begin to download and setup. I will show you guys how you can download and setup Python for windows and then we will install Tensorflow on Windows.
+
+    First step you must download and install a 64-bit version of Python >=3.5.2 remember don’t install x86 (32-bit) version.
+        Download Python here 
+        Run the setup (https://www.python.org/ftp/python/3.5.2/python-3.5.2-amd64.exe)
